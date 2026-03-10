@@ -1,0 +1,7 @@
+/* Import Tailwind base, components, and utilities */
+@import "tailwindcss/preflight";
+
+@tailwind utilities;
+
+/* Import tw-animate-css animations */
+@import "tw-animate-css";
